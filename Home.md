@@ -15,3 +15,6 @@ Currently fully compatible with Optifine.
 ### Iris
 Mostly working with Iris. Things that are not:
  - Global Illumination (RSM)
+
+# Support
+My work is free, but if you'd like to support further development you can find me on [Patreon](https://www.patreon.com/null511?fan_landing=true).
